@@ -1,5 +1,7 @@
 # Galicia
 
+[![CI](https://github.com/ferenczukhq/galicia/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/ferenczukhq/galicia/actions/workflows/ci.yml?query=branch%3Amain+event%3Apush)
+
 **An open-source reconciliation layer that keeps checking the ledger, specified before it is built.**
 
 Customer money exists twice: as cash held at banks, and as balances in a ledger. Galicia checks, on a schedule, that the two keep agreeing, and says when they stop. This repository holds its design specification: four primitives, in the order a control lives.
